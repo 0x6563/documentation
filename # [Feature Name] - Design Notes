@@ -1,0 +1,93 @@
+# [Feature Name] - Design Notes
+
+## Opportunity
+
+*What specific gap or potential exists?*
+
+Current state and the opportunity for improvement. Could be fixing something broken, adding missing capabilities, or enabling new possibilities.
+
+```example
+// Show the current experience or gap
+```
+
+## Motivation
+
+*Why does this matter? What's the impact on users/developers?*
+
+The underlying issues that make this opportunity worth pursuing. Connect to user workflows and development experience.
+
+## Proposed Solution
+
+*High-level approach and key design decisions*
+
+Core concept and main architectural choices. What's the essential idea?
+
+### Behavior & Examples
+
+*How will this actually work in practice?*
+
+```example
+// Show the proposed syntax/usage
+```
+
+Concrete examples of the new experience, covering:
+- Basic usage patterns
+- Edge cases or variations
+- How it integrates with existing features
+
+### Design Decisions
+
+*Key choices made and alternatives considered*
+
+**[Decision Name]**: Why chose X over Y
+- **Option A**: Description, pros/cons
+- **Option B**: Description, pros/cons  
+- **Chosen**: Rationale for the choice
+
+### Trade-offs Analysis
+
+*Key tensions and dual-edged aspects of this approach*
+
+- **Flexibility vs Complexity**: Provides powerful customization options but requires users to understand more concepts
+- **Performance vs Maintainability**: Optimized path is faster but harder to debug and evolve
+- **Backward Compatibility**: Preserves existing workflows but limits how clean the new API can be
+
+*Net assessment: [Your overall take on whether the trade-offs are worth it]*
+
+## Approach & Scope
+
+*How to think about building this*
+
+### Development Approach
+High-level strategy for tackling this problem. What would you start with? What feels most/least risky?
+
+### Scope Boundaries
+What's included and excluded from this design. Where do you draw the lines?
+
+## Unresolved Decisions
+
+*Design choices that still need to be made*
+
+1. **Decision Category**: Specific open issue and options being considered
+2. **Another Issue**: What needs to be decided and why it matters
+
+## Personal Notes
+
+*Hesitations, concerns, and gut feelings*
+
+### Concerns
+- What aspects feel risky or uncertain?
+- Where might this approach break down?
+- Implementation challenges that worry you
+
+### Alternatives Not Pursued
+- Ideas you're not pursuing and why
+- Different approaches that were tempting but rejected
+
+### Confidence Level
+- What parts feel solid vs experimental?
+- Where do you need more validation?
+
+---
+*Status: [Draft/In Progress/Blocked/Implemented]*
+*Last Updated: [Date]*
